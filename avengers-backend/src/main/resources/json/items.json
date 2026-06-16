@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "id": "health_pack",          "name": "Health Pack",          "type": "CONSUMABLE", "hpRestore": 30, "energyRestore": 0,  "powerBonus": 0 },
+    { "id": "energy_pack",          "name": "Energy Pack",          "type": "CONSUMABLE", "hpRestore": 0,  "energyRestore": 40, "powerBonus": 0 },
+    { "id": "asgardian_mead",       "name": "Asgardian Mead",       "type": "CONSUMABLE", "hpRestore": 20, "energyRestore": 20, "powerBonus": 0 },
+    { "id": "keycard",              "name": "Keycard",              "type": "QUEST",      "hpRestore": 0,  "energyRestore": 0,  "powerBonus": 0 },
+    { "id": "arc_reactor_fragment", "name": "Arc Reactor Fragment", "type": "QUEST",      "hpRestore": 0,  "energyRestore": 0,  "powerBonus": 0 },
+    { "id": "chitauri_datachip",    "name": "Chitauri Datachip",    "type": "QUEST",      "hpRestore": 0,  "energyRestore": 0,  "powerBonus": 0 },
+    { "id": "chitauri_weapon",      "name": "Chitauri Weapon",      "type": "WEAPON",     "hpRestore": 0,  "energyRestore": 0,  "powerBonus": 1 }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "heroes": [
+    {
+      "name": "Iron Man",
+      "role": "TACTICAL_DPS",
+      "range": "RANGED",
+      "threatLevel": 8,
+      "movement": 6,
+      "hp": 90,
+      "power": 7,
+      "agility": 6,
+      "defense": 8,
+      "energy": 100,
+
+      "special": "SCAN",
+      "specialDescription": "Reveal enemy stats, weaknesses and next action.",
+      "specialCost": 20,
+      "specialCooldown": 3,
+
+      "ultimateAbility": "HOUSE_PARTY_PROTOCOL",
+      "ultimateDescription": "Deploy multiple autonomous suits for battlefield-wide attacks.",
+      "ultimateCost": 80,
+
+      "attackBonus": 0,
+      "defensePierce": 2,
+      "criticalChance": 10,
+
+      "onHitStatus": null,
+      "onHitThreshold": 0,
+
+      "passive": "ADAPTIVE_TARGETING",
+      "passiveDescription": "Repeated attacks on same target gain bonus damage.",
+
+      "resistances": ["TECH", "ENERGY"],
+      "weaknesses": ["EMP", "MAGIC"]
+    },
+
+    {
+      "name": "Captain America",
+      "role": "LEADER_TANK",
+      "range": "HYBRID",
+      "threatLevel": 8,
+      "movement": 5,
+      "hp": 95,
+      "power": 7,
+      "agility": 7,
+      "defense": 9,
+      "energy": 100,
+
+      "special": "SHIELD_THROW",
+      "specialDescription": "Ricochet attack hitting multiple enemies.",
+      "specialCost": 20,
+      "specialCooldown": 3,
+
+      "ultimateAbility": "AVENGERS_ASSEMBLE",
+      "ultimateDescription": "All allies gain attack, defense and morale bonuses.",
+      "ultimateCost": 75,
+
+      "attackBonus": 1,
+      "defensePierce": 1,
+      "criticalChance": 8,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 16,
+
+      "passive": "INSPIRING_LEADER",
+      "passiveDescription": "Nearby allies gain defense.",
+
+      "resistances": ["FEAR", "MIND_CONTROL"],
+      "weaknesses": ["COSMIC_DAMAGE"]
+    },
+
+    {
+      "name": "Thor",
+      "role": "BRUISER",
+      "range": "HYBRID",
+      "threatLevel": 10,
+      "movement": 5,
+      "hp": 100,
+      "power": 9,
+      "agility": 5,
+      "defense": 7,
+      "energy": 100,
+
+      "special": "LIGHTNING_STRIKE",
+      "specialDescription": "Heavy lightning damage with splash effect.",
+      "specialCost": 25,
+      "specialCooldown": 4,
+
+      "ultimateAbility": "GODSTORM",
+      "ultimateDescription": "Massive battlefield lightning storm.",
+      "ultimateCost": 90,
+
+      "attackBonus": 2,
+      "defensePierce": 0,
+      "criticalChance": 15,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 18,
+
+      "passive": "GOD_OF_THUNDER",
+      "passiveDescription": "Immune to shock effects.",
+
+      "resistances": ["LIGHTNING", "COSMIC"],
+      "weaknesses": ["MAGIC_DRAIN"]
+    },
+
+    {
+      "name": "Hulk",
+      "role": "TANK",
+      "range": "MELEE",
+      "threatLevel": 10,
+      "movement": 4,
+      "hp": 140,
+      "power": 10,
+      "agility": 3,
+      "defense": 9,
+      "energy": 100,
+
+      "special": "HULK_SMASH",
+      "specialDescription": "Area damage with knockback.",
+      "specialCost": 30,
+      "specialCooldown": 4,
+
+      "ultimateAbility": "WORLD_BREAKER",
+      "ultimateDescription": "Devastating shockwave damaging all enemies.",
+      "ultimateCost": 100,
+
+      "attackBonus": 3,
+      "defensePierce": 2,
+      "criticalChance": 5,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 18,
+
+      "passive": "ANGER",
+      "passiveDescription": "Power increases as HP decreases.",
+
+      "resistances": ["PHYSICAL", "POISON"],
+      "weaknesses": ["MIND_CONTROL"]
+    },
+
+    {
+      "name": "Black Widow",
+      "role": "ASSASSIN",
+      "range": "HYBRID",
+      "threatLevel": 7,
+      "movement": 8,
+      "hp": 75,
+      "power": 6,
+      "agility": 9,
+      "defense": 5,
+      "energy": 100,
+
+      "special": "STEALTH",
+      "specialDescription": "Cannot be targeted and gains critical bonus.",
+      "specialCost": 15,
+      "specialCooldown": 2,
+
+      "ultimateAbility": "RED_ROOM_PROTOCOL",
+      "ultimateDescription": "Disable enemy abilities and sensors.",
+      "ultimateCost": 70,
+
+      "attackBonus": 0,
+      "defensePierce": 0,
+      "criticalChance": 25,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 15,
+
+      "passive": "MASTER_SPY",
+      "passiveDescription": "First strike deals bonus damage.",
+
+      "resistances": ["STEALTH_DETECTION"],
+      "weaknesses": ["AREA_ATTACKS"]
+    },
+
+    {
+      "name": "Hawkeye",
+      "role": "RANGED_DPS",
+      "range": "RANGED",
+      "threatLevel": 7,
+      "movement": 6,
+      "hp": 80,
+      "power": 7,
+      "agility": 8,
+      "defense": 5,
+      "energy": 100,
+
+      "special": "TRICK_ARROW",
+      "specialDescription": "Choose stun, explosive or piercing arrow.",
+      "specialCost": 15,
+      "specialCooldown": 2,
+
+      "ultimateAbility": "ARROW_STORM",
+      "ultimateDescription": "Rain arrows over the entire battlefield.",
+      "ultimateCost": 75,
+
+      "attackBonus": 2,
+      "defensePierce": 3,
+      "criticalChance": 20,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 15,
+
+      "passive": "SHARPSHOOTER",
+      "passiveDescription": "Bonus critical chance at long range.",
+
+      "resistances": [],
+      "weaknesses": ["MELEE"]
+    },
+
+    {
+      "name": "Scarlet Witch",
+      "role": "CONTROLLER",
+      "range": "RANGED",
+      "threatLevel": 10,
+      "movement": 5,
+      "hp": 85,
+      "power": 10,
+      "agility": 6,
+      "defense": 5,
+      "energy": 120,
+
+      "special": "CHAOS_MAGIC",
+      "specialDescription": "Apply random devastating status effects.",
+      "specialCost": 35,
+      "specialCooldown": 5,
+
+      "ultimateAbility": "NO_MORE_ENEMIES",
+      "ultimateDescription": "Severely weaken all enemies.",
+      "ultimateCost": 100,
+
+      "attackBonus": 3,
+      "defensePierce": 4,
+      "criticalChance": 15,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 16,
+
+      "passive": "REALITY_WARP",
+      "passiveDescription": "Chance to negate incoming damage.",
+
+      "resistances": ["MAGIC"],
+      "weaknesses": ["FOCUS_FIRE"]
+    },
+
+    {
+      "name": "Vision",
+      "role": "CONTROL_TANK",
+      "range": "HYBRID",
+      "threatLevel": 8,
+      "movement": 6,
+      "hp": 95,
+      "power": 8,
+      "agility": 7,
+      "defense": 8,
+      "energy": 110,
+
+      "special": "PHASE_SHIFT",
+      "specialDescription": "Become intangible and avoid physical attacks.",
+      "specialCost": 25,
+      "specialCooldown": 3,
+
+      "ultimateAbility": "MIND_STONE_BLAST",
+      "ultimateDescription": "High-energy beam piercing all targets.",
+      "ultimateCost": 85,
+
+      "attackBonus": 1,
+      "defensePierce": 3,
+      "criticalChance": 10,
+
+      "onHitStatus": null,
+      "onHitThreshold": 14,
+
+      "passive": "SYNTHETIC_BODY",
+      "passiveDescription": "Regenerates energy each round.",
+
+      "resistances": ["PHYSICAL"],
+      "weaknesses": ["MAGIC"]
+    },
+
+    {
+      "name": "Spider-Man",
+      "role": "SKIRMISHER",
+      "range": "HYBRID",
+      "threatLevel": 8,
+      "movement": 10,
+      "hp": 85,
+      "power": 7,
+      "agility": 10,
+      "defense": 6,
+      "energy": 100,
+
+      "special": "WEB_TRAP",
+      "specialDescription": "Root enemy for two turns.",
+      "specialCost": 20,
+      "specialCooldown": 3,
+
+      "ultimateAbility": "WEB_DOMINATION",
+      "ultimateDescription": "Immobilize multiple enemies.",
+      "ultimateCost": 80,
+
+      "attackBonus": 1,
+      "defensePierce": 1,
+      "criticalChance": 18,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 15,
+
+      "passive": "SPIDER_SENSE",
+      "passiveDescription": "Chance to dodge attacks completely.",
+
+      "resistances": ["TRAPS"],
+      "weaknesses": ["SONIC"]
+    },
+
+    {
+      "name": "Doctor Strange",
+      "role": "SUPPORT_CONTROLLER",
+      "range": "RANGED",
+      "threatLevel": 10,
+      "movement": 5,
+      "hp": 80,
+      "power": 10,
+      "agility": 5,
+      "defense": 7,
+      "energy": 130,
+
+      "special": "TIME_LOOP",
+      "specialDescription": "Restore ally state or reverse enemy action.",
+      "specialCost": 40,
+      "specialCooldown": 5,
+
+      "ultimateAbility": "MIRROR_DIMENSION",
+      "ultimateDescription": "Trap enemies in a magical battlefield.",
+      "ultimateCost": 100,
+
+      "attackBonus": 2,
+      "defensePierce": 5,
+      "criticalChance": 10,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 16,
+
+      "passive": "SORCERER_SUPREME",
+      "passiveDescription": "All cooldowns reduced by 1 turn.",
+
+      "resistances": ["MAGIC"],
+      "weaknesses": ["SILENCE"]
+    },
+
+    {
+      "name": "Black Panther",
+      "role": "ASSASSIN_TANK",
+      "range": "MELEE",
+      "threatLevel": 9,
+      "movement": 8,
+      "hp": 90,
+      "power": 8,
+      "agility": 9,
+      "defense": 8,
+      "energy": 100,
+
+      "special": "KINETIC_RELEASE",
+      "specialDescription": "Release stored vibranium energy.",
+      "specialCost": 25,
+      "specialCooldown": 3,
+
+      "ultimateAbility": "KING_OF_WAKANDA",
+      "ultimateDescription": "Gain massive buffs and empower allies.",
+      "ultimateCost": 85,
+
+      "attackBonus": 2,
+      "defensePierce": 2,
+      "criticalChance": 15,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 18,
+
+      "passive": "VIBRANIUM_SUIT",
+      "passiveDescription": "Stores incoming damage for later release.",
+
+      "resistances": ["PHYSICAL"],
+      "weaknesses": ["MAGIC"]
+    },
+
+    {
+      "name": "Captain Marvel",
+      "role": "COSMIC_DPS",
+      "range": "HYBRID",
+      "threatLevel": 10,
+      "movement": 7,
+      "hp": 110,
+      "power": 9,
+      "agility": 7,
+      "defense": 8,
+      "energy": 120,
+
+      "special": "BINARY_MODE",
+      "specialDescription": "Massive temporary stat boost.",
+      "specialCost": 35,
+      "specialCooldown": 5,
+
+      "ultimateAbility": "PHOTON_NOVA",
+      "ultimateDescription": "Unleash devastating cosmic energy.",
+      "ultimateCost": 95,
+
+      "attackBonus": 4,
+      "defensePierce": 3,
+      "criticalChance": 15,
+
+      "onHitStatus": "STUNNED",
+      "onHitThreshold": 14,
+
+      "passive": "COSMIC_ENERGY",
+      "passiveDescription": "Regain energy after defeating enemies.",
+
+      "resistances": ["ENERGY", "COSMIC"],
+      "weaknesses": ["MAGIC"]
+    }
+  ]
+}

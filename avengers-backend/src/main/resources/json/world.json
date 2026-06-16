@@ -1,0 +1,72 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "name": "Stark Tower Incursion — Operation Dark Signal",
+      "entryRoom": "room_001",
+      "objectiveItem": "chitauri_datachip",
+      "rooms": [
+        {
+          "id": "room_001",
+          "name": "Rooftop Landing Zone",
+          "summary": "The rooftop landing pad of Stark Tower, a Chitauri warzone. No enemies here. Two S.H.I.E.L.D. supply crates are worth checking. The only way down is the blasted stairwell door to the north.",
+          "exits": { "north": "room_002" },
+          "items": [ "health_pack", "energy_pack" ],
+          "enemies": [],
+          "levelExit": false
+        },
+        {
+          "id": "room_002",
+          "name": "Stairwell B — Level 42",
+          "summary": "A dark concrete stairwell shaft. Two Chitauri Scouts hold the landing with rifles trained on the entrance. A medkit is wedged under collapsed railing. North continues down toward Level 40; south climbs back to the roof.",
+          "exits": { "south": "room_001", "north": "room_003" },
+          "items": [ "health_pack" ],
+          "enemies": [
+            { "id": "scout_alpha", "name": "Chitauri Scout Alpha", "hp": 35, "power": 5, "defense": 4 },
+            { "id": "scout_beta", "name": "Chitauri Scout Beta", "hp": 30, "power": 4, "defense": 3 }
+          ],
+          "levelExit": false
+        },
+        {
+          "id": "room_003",
+          "name": "Level 40 Corridor",
+          "summary": "Stark's executive floor, colonized by Chitauri barricades. A Chitauri Soldier and a hovering Drone guard the corridor. A keycard lies on the floor by the east barricade. South returns to the stairwell; the east door to Stark's lab is sealed and needs the keycard.",
+          "exits": { "south": "room_002", "east": "room_004" },
+          "lockedExits": { "east": "keycard" },
+          "items": [ "keycard", "energy_pack" ],
+          "enemies": [
+            { "id": "chitauri_soldier", "name": "Chitauri Soldier", "hp": 55, "power": 7, "defense": 6, "onHitStatus": "STUNNED", "onHitThreshold": 18 },
+            { "id": "chitauri_drone", "name": "Chitauri Drone", "hp": 25, "power": 5, "defense": 2, "onHitStatus": "POISONED", "onHitThreshold": 16 }
+          ],
+          "levelExit": false
+        },
+        {
+          "id": "room_004",
+          "name": "Stark Emergency Lab",
+          "summary": "A shielded, untouched lab, the last safe room. An arc reactor fragment glows on a cradle at center; a locker holds Asgardian mead and a half-disassembled Chitauri weapon sits on the workbench. West leads back to the corridor; north leads to the Server Room.",
+          "exits": { "west": "room_003", "north": "room_005" },
+          "items": [ "arc_reactor_fragment", "asgardian_mead", "chitauri_weapon" ],
+          "enemies": [],
+          "levelExit": false
+        },
+        {
+          "id": "room_005",
+          "name": "Server Room — Level 40 Core",
+          "summary": "A Chitauri command node grown over Stark's servers, pulsing with violet light. The Chitauri Warlord waits at the center, guarding the relay console. The datachip cannot be taken until the Warlord falls. South leads back to the lab.",
+          "exits": { "south": "room_004" },
+          "items": [],
+          "enemies": [
+            {
+              "id": "chitauri_warlord", "name": "Chitauri Warlord", "hp": 120, "power": 10, "defense": 8,
+              "dropItem": "chitauri_datachip",
+              "enrageBelowHp": 59, "enragedPower": 12, "enragedAttacks": 2,
+              "blastThreshold": 17, "blastDamage": 15,
+              "stealthVulnerable": true
+            }
+          ],
+          "levelExit": false
+        }
+      ]
+    }
+  ]
+}
